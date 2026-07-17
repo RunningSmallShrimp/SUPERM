@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario - 超级玛丽</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="480"></canvas>
+        <div id="hud">
+            <div class="hud-item">
+                <span class="hud-label">MARIO</span>
+                <span id="score">000000</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">COINS</span>
+                <span id="coins">00</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">WORLD</span>
+                <span id="world">1-1</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">TIME</span>
+                <span id="time">400</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">LIVES</span>
+                <span id="lives">3</span>
+            </div>
+        </div>
+        <div id="start-screen" class="overlay">
+            <h1>SUPER MARIO</h1>
+            <h2>超级玛丽</h2>
+            <p>Press ENTER or SPACE to Start</p>
+            <p class="controls">
+                Arrow Keys / WASD to Move<br>
+                Space / Up / W to Jump<br>
+                Shift to Run
+            </p>
+        </div>
+        <div id="gameover-screen" class="overlay hidden">
+            <h1>GAME OVER</h1>
+            <p>Press ENTER to Restart</p>
+        </div>
+        <div id="win-screen" class="overlay hidden">
+            <h1>COURSE CLEAR!</h1>
+            <p id="final-score">Score: 0</p>
+            <p>Press ENTER to Play Again</p>
+        </div>
+    </div>
+    <script src="js/constants.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/sprites.js"></script>
+    <script src="js/level.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/enemy.js"></script>
+    <script src="js/coin.js"></script>
+    <script src="js/physics.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
